@@ -1,0 +1,19 @@
+{
+  "name": "day01-event-loop-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ShopEase API: hands-on Node.js event loop lab",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:pool8": "node server.js --pool=8",
+    "order": "node scripts/event-loop-order.js",
+    "test:blocking": "node scripts/load-test.js blocking",
+    "test:worker": "node scripts/load-test.js worker",
+    "test:signup": "node scripts/load-test.js signup",
+    "test:signup-sync": "node scripts/load-test.js signupSync",
+    "test:errors": "node scripts/load-test.js errors"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.21.2" }
+}

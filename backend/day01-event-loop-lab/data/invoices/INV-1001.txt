@@ -1,0 +1,7 @@
+ShopEase Invoice INV-1001
+-------------------------
+Customer : Priya Sharma
+Items    : 1 x Wireless Mouse   Rs. 899
+           2 x USB-C Cable      Rs. 598
+Total    : Rs. 1,497
+Status   : PAID
